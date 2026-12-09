@@ -1,0 +1,13 @@
+.env
+.env.local
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.egg-info/
+node_modules/
+.next/
+frontend/next-env.d.ts
+.DS_Store
+CLAUDE.md
+.claude/
